@@ -1,0 +1,32 @@
+.splash-container{
+    height:100vh;
+    background:#009245;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.logo-circle{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:60px;
+    margin-bottom:30px;
+}
+
+.splash-container h1{
+    font-size:42px;
+    font-weight:700;
+    margin:0;
+}
+
+.splash-container p{
+    font-size:20px;
+    margin-top:10px;
+}
